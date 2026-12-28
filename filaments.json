@@ -1,0 +1,14 @@
+[
+    {
+        "brand": "esun",
+        "color": "white",
+        "material": "pla+",
+        "weight": 1000.0
+    },
+    {
+        "brand": "esun",
+        "color": "gray",
+        "material": "pla+",
+        "weight": 1000.0
+    }
+]
