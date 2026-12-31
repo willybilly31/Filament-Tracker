@@ -11,11 +11,11 @@ I also made this project because i wanted to get better at Python.
 
 ## Screenshots
 
-<img src="pictures/SS1.png" width="400">
-<img src="pictures/SS2.png" width="400">
-<img src="pictures/SS3.png" width="400">
-<img src="pictures/SS4.png" width="400">
-<img src="pictures/SS5.png" width="400">
+<img src="Pictures/SS1.png" width="400">
+<img src="Pictures/SS2.png" width="400">
+<img src="Pictures/SS3.png" width="400">
+<img src="Pictures/SS4.png" width="400">
+<img src="Pictures/SS5.png" width="400">
 
 ## Features
 - Add filament spools
