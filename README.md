@@ -8,3 +8,13 @@ My solution to this problem was coding my own app in python that easily lets me 
 I also made this project because i wanted to get better at Python.
 
 ## Screenshots
+
+
+## Features
+- Add filament spools
+- Edit existing spool information
+- Remove filament spools
+- Dropdown menus for brands and filament types
+- Filament weight tracking
+- Inventory saving using JSON
+- Dark UI
