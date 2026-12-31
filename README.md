@@ -1,5 +1,7 @@
 # Filament Tracker
 A desktop application built in Python using CustomTkinter that allows you to easily keep track of your 3d printing filament inventory.
+
+Note : This is only for MacOS with Apple M series chips.
 ### Why did i make this?
 As someone who does alot of 3d printing i never really know how much filament i have left and with the amount of filament spools i own i tend to lose track of what colors i own. 
 
@@ -23,4 +25,13 @@ I also made this project because i wanted to get better at Python.
 - Filament weight tracking
 - Inventory saving using JSON
 - Dark UI
+
+
+## Installation
+
+- Go to the [latest release](https://github.com/willybilly31/Filament-Tracker/releases/latest).
+- Download and extract 'Filament-Tracker-MacOS.zip'
+- Drag Filament Tracker.app to applications folder
+- Ready to launch
+
 
