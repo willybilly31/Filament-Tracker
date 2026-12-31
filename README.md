@@ -9,6 +9,11 @@ I also made this project because i wanted to get better at Python.
 
 ## Screenshots
 
+<img src="pictures/SS1.png" width="400">
+<img src="pictures/SS2.png" width="400">
+<img src="pictures/SS3.png" width="400">
+<img src="pictures/SS4.png" width="400">
+<img src="pictures/SS5.png" width="400">
 
 ## Features
 - Add filament spools
@@ -18,3 +23,4 @@ I also made this project because i wanted to get better at Python.
 - Filament weight tracking
 - Inventory saving using JSON
 - Dark UI
+
