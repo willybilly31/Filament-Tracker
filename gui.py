@@ -148,6 +148,7 @@ def open_add_window():
     )
     material_input.pack(pady=10)
 
+
     weight_input = ctk.CTkEntry(
         window,
         placeholder_text="Weight (g)",
@@ -157,6 +158,51 @@ def open_add_window():
     )
     weight_input.insert(0, "1000")
     weight_input.pack(pady=10)
+
+    quantity = ctk.IntVar(value=1)
+
+    quantity_label = ctk.CTkLabel(window, text="Quantity")
+    quantity_label.pack(pady=5)
+
+    quantity_frame = ctk.CTkFrame(window, fg_color="transparent")
+    quantity_frame.pack(pady=10)
+
+    def increase_quantity():
+        quantity.set(quantity.get() + 1)
+
+    def decrease_quantity():
+        if quantity.get() > 1:
+            quantity.set(quantity.get() - 1)
+
+    minus_button = ctk.CTkButton(
+        quantity_frame,
+        text="-",
+        width=40,
+        height=40,
+        fg_color="#1E3169",
+        hover_color="#0E1733",
+        command=decrease_quantity
+    )
+    minus_button.pack(side="left", padx=10)
+
+    quantity_display = ctk.CTkLabel(
+        quantity_frame,
+        textvariable=quantity,
+        width=50,
+        font=ctk.CTkFont(size=20, weight="bold")
+    )
+    quantity_display.pack(side="left", padx=10)
+
+    plus_button = ctk.CTkButton(
+        quantity_frame,
+        text="+",
+        width=40,
+        height=40,
+        fg_color="#1E3169",
+        hover_color="#0E1733",
+        command=increase_quantity
+    )
+    plus_button.pack(side="left", padx=10)
 
     def handle_add():
         brand = brand_input.get()
@@ -177,7 +223,8 @@ def open_add_window():
             messagebox.showerror("Error", "Please enter a valid weight.")
             return
 
-        add_filament(filaments, brand, color, material, float(weight))
+        for _ in range(quantity.get()):
+            add_filament(filaments, brand, color, material, float(weight))
         save_filaments(filaments)
         refresh_inventory()
         window.destroy()
@@ -203,12 +250,11 @@ def handle_remove(index):
         save_filaments(filaments)
         refresh_inventory()
 
-
 def open_edit_window(index):
     filament = filaments[index]
     window = ctk.CTkToplevel(app)
     window.title("Edit Filament")
-    window.geometry("400x500")
+    window.geometry("400x310")
     window.resizable(False, False)
     window.grab_set()
 
@@ -296,9 +342,7 @@ def open_edit_window(index):
         command=handle_edit
     )
 
-    save_button.pack(pady=20)
-
-
+    save_button.pack(pady=10)
 
 def open_use_window(index):
     filament = filaments[index]
@@ -350,9 +394,7 @@ def open_use_window(index):
         command=handle_use
     )
 
-    use_button.pack(pady=20)
-
-
+    use_button.pack()
 
 frame.pack(
     fill="both",
@@ -364,15 +406,10 @@ title.pack(side="left", pady=20, padx=20)
 
 add_button.pack(side="right", pady=20, padx=20)
 
-
-
 inventory.pack(fill="both", expand=True, padx=20, pady=20)
 
 add_button.configure(command=open_add_window)
 
 refresh_inventory()
-
-
-
 
 app.mainloop()
