@@ -1,17 +1,5 @@
 [
     {
-        "brand": "Overture",
-        "color": "Yellow",
-        "material": "TPU",
-        "weight": 350.0
-    },
-    {
-        "brand": "Bambu Lab",
-        "color": "Black",
-        "material": "PLA",
-        "weight": 1000.0
-    },
-    {
         "brand": "Bambu Lab",
         "color": "Black",
         "material": "PLA Matte",
