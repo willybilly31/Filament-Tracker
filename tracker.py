@@ -1,9 +1,14 @@
 import json
-import os
+from pathlib import Path
+
+APP_DIR = Path.home() / "Library" / "Application Support" / "Filament Tracker"
+APP_DIR.mkdir(parents=True, exist_ok=True)
+
+DATA_FILE = APP_DIR / "filaments.json"
 
 
 def save_filaments(filaments):
-    with open("filaments.json", "w") as file:
+    with open(DATA_FILE, "w") as file:
         json.dump(filaments, file, indent=4)
 
 def view_inventory(filaments):
@@ -54,7 +59,7 @@ def use_filament(filaments, index, used_weight):
     filaments[index]['weight'] -= amount
 
 def load_filaments():
-    if os.path.exists("filaments.json"):
-        with open("filaments.json", "r") as file:
+    if DATA_FILE.exists():
+        with open(DATA_FILE, "r") as file:
             return json.load(file)
     return []
